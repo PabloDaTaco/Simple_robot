@@ -5,7 +5,7 @@ import numpy as np
 from gymnasium import spaces
 from pathlib import Path
 
-def RobotEnv(gym.Env):
+def RobotEnv(Gym.Env):
     def __init__(self):
         super().__init__()
 
