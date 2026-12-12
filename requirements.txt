@@ -1,0 +1,33 @@
+# Core numerical computing
+numpy
+scipy
+matplotlib
+pandas
+
+# Physics simulation
+mujoco
+
+# Robot models and mesh processing
+trimesh
+lxml
+
+# Control and kinematics
+control
+ikpy
+
+# User input and hardware communication
+pygame
+pyserial
+
+# Configuration and development
+pyyaml
+tqdm
+pytest
+
+# Optional: reinforcement learning
+# gymnasium[mujoco]
+# stable-baselines3
+# tensorboard
+
+# Optional: computer vision
+# opencv-python
